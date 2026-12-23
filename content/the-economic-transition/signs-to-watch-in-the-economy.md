@@ -10,6 +10,7 @@ Look for changes that appear together. A fall in time per estimate means little 
 | --- | --- | --- |
 | Cost per accepted job | Same quality, all attempts and review | Easier customers selected |
 | Paid hours and [labour share](../employment-pay-and-skills/wages-bargaining-power-and-labours-share-of-income.md) | Same workers and whole market | Tasks outsourced or firms closing |
+| Pay against machine cost | Hourly pay, the rent for a machine giving the same result and the monthly cost of essentials | A change in who does the work, such as more trainees |
 | First jobs and training | Applications, first paid starts, supervision and progression for each age group | A recruitment rate recovers because existing employment has fallen, or changes in education delay entry |
 | Accumulation | Net asset shares of the original owners, sellers, entrants and heirs across investments | New work, genuine losses borne and changes in asset prices can explain divergent returns |
 | Freedom to refuse | Money and service access remaining after a refusal, by payment date | A joint household balance may be inaccessible to the person leaving |

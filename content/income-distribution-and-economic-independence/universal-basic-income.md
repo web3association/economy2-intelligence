@@ -12,4 +12,12 @@ For 1,000 adults, £200 each costs £2.4 million a year before administration. I
 
 Cash lets the [family losing design income](when-production-rises-but-earnings-fall.md) decide what it needs. Where supply is fixed, some of the benefit can reach landlords through higher rents. Compare new leases with existing ones and track construction before assuming how much.
 
+## How large is a payment that covers essentials?
+
+A payment of £200 a month is a supplement. Suppose £800 covers essentials. That is £9,600 a year for each adult. In an economy producing £48,000 per adult it equals a fifth of all output, before any other public service. If output per adult doubled to £96,000 and the payment kept the same purchasing power, it would equal a tenth.
+
+Some of the money comes back through tax from people who do not need it, so the net transfer is smaller. The government still has to collect it. Growth makes the payment easier to afford only if taxes reach the gains. They may not if the extra income goes to [owners abroad](who-gains-across-countries.md#what-if-the-owners-live-abroad) or appears as lower prices. Compare [the possible sources](../prices-money-and-public-finances/a-public-budget-with-less-labour-income.md) before promising the full amount.
+
+## What does the evidence show?
+
 A [US cash experiment](https://www.nber.org/papers/w32719) found lower labour force participation among recipients. A [study of Alaska's dividend](https://www.nber.org/papers/w24312) found no overall employment decline. Scale, duration and effects on local demand differ. Neither establishes what a permanent national payment funded by residents' taxes would do. Compare [service guarantees](universal-basic-services.md) where cash cannot secure timely supply.

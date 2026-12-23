@@ -32,6 +32,23 @@ A universal £300 with £300 recovered from each of the other 80 households in t
 
 Use existing payments where they reach people promptly. Where losses are widespread and records lag, a broad advance with later, affordable recovery can protect more people in time. Keep a route for extra costs and [people with no prior payslip](../the-economic-transition/displacement-and-the-income-gap.md). If later recovery is unreliable, budget the likely cost or narrow the advance. Test [the freedom to refuse](economic-dependence-and-independence.md) under each rule.
 
+## Which other approaches could help?
+
+Several other forms of support address part of the problem. Compare what each needs in order to work and who it leaves out.
+
+| Approach | How it helps | Works best when | Who it can miss |
+| --- | --- | --- | --- |
+| Negative income tax | Tops up people below a set income and withdraws the payment as earnings rise | Records of income are current | Anyone whose income falls faster than the records change |
+| Wage top-up | Adds to low pay | Jobs exist but pay too little | Anyone without a job |
+| Job guarantee | Offers [a public post at a set wage](../human-contribution-and-purpose/life-with-little-paid-employment.md#would-an-offer-of-paid-work-be-better) to everyone who wants one | Useful work and supervision are available | Anyone who cannot take a post |
+| Earnings insurance | Replaces part of lost pay for a limited time | The loss is temporary | Anyone with no past wage and anyone still without work when it ends |
+| One-off capital grant | Gives each person a sum to train, invest or start a business | People have time to recover from a poor choice | Anyone who loses or spends it before the need ends |
+| [Share of computing capacity](social-dividends-and-wider-asset-ownership.md#could-everyone-receive-a-share-of-computing-capacity) | Lets people make things or run a service themselves | The remaining tools and materials are within reach | Anyone whose need is for rent, food or care |
+
+A negative income tax can leave people with the same net income as a universal payment recovered through tax. The practical differences are who has to apply, how quickly money arrives and what happens when records are wrong.
+
+Wage top-ups and earnings insurance start from a paid job. They suit an economy in which jobs are changing, and lose strength as paid work shrinks or its pay collapses. Someone whose work brings in [£320 a month](../employment-pay-and-skills/if-machines-are-better-at-everything.md#what-if-machine-time-becomes-cheap) would receive £160 from a 50% top-up. The total of £480 is still £320 short of £800 in essential bills. Use these tools while work is widely available and keep separate support for the people they miss.
+
 ## When is the money available?
 
 A dividend of £900 at the end of each quarter is worth £3,600 a year, the same as £300 a month. If rent is due monthly, who can cover the first two instalments? Compare arrears and borrowing costs before treating the payments as interchangeable.

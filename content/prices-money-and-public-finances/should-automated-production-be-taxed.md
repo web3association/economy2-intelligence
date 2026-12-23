@@ -6,6 +6,16 @@ description: "The arguments for and against taxing equipment, computing use or r
 
 A levy on each machine could finance support in places losing jobs. It could also make a lifting device more expensive for a worker who needs it. Counting machines is a poor proxy for the earnings displaced when the same device can assist a team or replace it.
 
+## Do existing taxes already favour machines?
+
+Before adding a levy, check whether current taxes make hiring a person dearer than using a machine. Suppose a person can do a job for £100 and a machine can do it for £110. Hiring the person uses fewer resources. Now add a tax of 28.5% on labour and 5% on equipment. The person costs the firm £128.50 and the machine £115.50. The firm buys the machine, even though it is the more expensive way to do the work.
+
+Those rates come from [research on US taxes in the 2010s](https://www.brookings.edu/articles/does-the-u-s-tax-code-favor-automation/), which put the effective rate above 28.5% on labour and at about 5% on equipment and software. Other countries differ, so check local rates first. The [same researchers](https://www.nber.org/papers/w27052) found that rebalancing the two would raise employment. In their model an additional tax on automation helps mainly when that rebalancing is not possible.
+
+A separate study asks [how long such a tax should last](https://www.nber.org/papers/w23806). It finds a case for taxing robots while people trained for routine work are still in the workforce, and none once they have left it.
+
+Even treatment removes a reason to automate that has nothing to do with cost. It does not keep a job where the machine is cheaper before tax. If the machine cost £90, equal rates would still favour it. Cutting taxes on wages also loses revenue, so decide [what replaces it](a-public-budget-with-less-labour-income.md).
+
 ## Three possible bases
 
 A charge on equipment raises the cost of investment. A charge per unit of computing reaches rented services too if usage can be measured, but treats useful research and routine generation alike. A charge on excess returns targets gains beyond an agreed normal return, though defining that allowance and locating the profit are difficult.

@@ -14,4 +14,18 @@ Cheap translation and research could help a smaller producer reach foreign custo
 
 Building a national alternative could keep expertise at home but use more resources than importing the service. Shared procurement could divide fixed costs across countries while retaining local knowledge. Include what happens if access ends before selecting the cheapest bid.
 
+## What if the owners live abroad?
+
+National taxes and dividends can only share income that a country can reach. Suppose a foreign firm sells automated services worth £10 million in a country and reports its £3 million profit elsewhere. A domestic tax on profits collects nothing. A 5% charge on the sales would collect £500,000. If customers have other suppliers, the firm may have to absorb it. If they do not, it can add the charge to its prices.
+
+* **Buy on better terms:** Public buyers can insist on records that move and a right to switch. Several small countries buying together have more to offer a supplier.
+* **Use openly available models:** These can cut licence fees where a country has the power, equipment and skills to run them. They may trail the best paid services.
+* **Share capacity with neighbours:** A joint facility spreads the fixed cost. It protects a member only if access continues during a dispute.
+* **Own part of production elsewhere:** A [public fund with shares in many countries](social-dividends-and-wider-asset-ownership.md#what-can-a-large-public-fund-achieve) receives income wherever the profit arises. Someone has to pay for the shares first.
+* **Agree tax rules together:** Countries can allocate some taxing rights to the place where customers live. The countries where owners are based have to accept it.
+
+None of these puts a poorer country in the same position as a richer one. A country with few exports and unreliable electricity may be unable to afford any of them. National schemes alone cannot ensure that everyone shares in the gains. Reaching people in those countries would take transfers or shared ownership across borders, which depend on other governments agreeing to them.
+
+## What should be measured?
+
 Measure outcomes for importers, displaced workers and owners separately. Falling international prices can narrow differences in consumption while increasing differences in the assets countries control.

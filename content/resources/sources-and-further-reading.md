@@ -56,6 +56,20 @@ Compares forms of mathematics assistance and subsequent performance without the 
 
 Compare written hints with unrestricted assistance. What the learner does unaided afterwards matters when choosing which parts of teaching to automate.
 
+## Growth
+
+**[The Simple Macroeconomics of AI](https://www.nber.org/papers/w32487) (2024 working paper), Daron Acemoglu**
+
+The case for modest gains over ten years, based on the tasks affected and the savings measured so far.
+
+**[Explosive growth from AI automation](https://arxiv.org/abs/2309.11690) (2023), Ege Erdil and Tamay Besiroglu**
+
+The case for taking much faster growth seriously, set against the main objections.
+
+**[Artificial Intelligence and Economic Growth](https://www.nber.org/papers/w23928) (2017 working paper), Philippe Aghion, Benjamin Jones and Charles Jones**
+
+Explains why essential tasks that are hard to improve can limit growth even when machines do most of the work.
+
 ## Labour and structural change
 
 **[Generative AI and Jobs](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) (2025), International Labour Organization and NASK**
@@ -73,6 +87,18 @@ Estimates local employment and wage effects of US industrial robotics. New deman
 **[New Frontiers](https://academic.oup.com/qje/article-abstract/139/3/1399/7630187) (2024), David Autor and colleagues**
 
 Traces the emergence of new work in the United States over much of a century. The historical record challenges a fixed view of occupations.
+
+**[We Won't be Missed](https://www.nber.org/papers/w34423) (2025 working paper), Pascual Restrepo**
+
+Models an economy in which computing can do all valuable work. It explains how people could keep some work while labour's share of income shrinks.
+
+**[Scenarios for the Transition to AGI](https://www.nber.org/papers/w32255) (2024 working paper), Anton Korinek and Donghyun Suh**
+
+Shows how wages could rise or collapse depending on the speed and extent of automation. The scenarios are not forecasts.
+
+**[Economic Possibilities for our Grandchildren](https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm) (1930), John Maynard Keynes**
+
+Predicts much higher living standards and suggests a fifteen-hour week. Compare it with what later happened to [working hours](https://ourworldindata.org/working-more-than-ever).
 
 **[Time use database](https://www.oecd.org/en/data/datasets/time-use-database.html) (ongoing), OECD**
 
@@ -115,6 +141,22 @@ A two-state US experiment found a reduction in labour force participation. Compa
 **[Fiscal Policy Can Help Broaden the Gains of AI to Humanity](https://www.imf.org/en/blogs/articles/2024/06/17/fiscal-policy-can-help-broaden-the-gains-of-ai-to-humanity) (2024), International Monetary Fund**
 
 Makes the case for adjusting social protection and the wider tax system and argues against a special tax on AI.
+
+**[Does the US Tax Code Favor Automation?](https://www.nber.org/papers/w27052) (2020 working paper), Daron Acemoglu, Andrea Manera and Pascual Restrepo**
+
+Compares US taxes on labour and equipment. The [summary](https://www.brookings.edu/articles/does-the-u-s-tax-code-favor-automation/) gives the main rates. Its results apply to one country in the 2010s.
+
+**[Should Robots be Taxed?](https://www.nber.org/papers/w23806) (2017 working paper), Joao Guerreiro, Sergio Rebelo and Pedro Teles**
+
+Makes the case for a temporary tax while people trained for routine work remain in the workforce.
+
+**[About the fund](https://www.nbim.no/en/about-us/about-the-fund/) (ongoing), Norges Bank Investment Management**
+
+Describes the size, spending rule and ownership of Norway's public fund. Oil income makes its origins hard to copy.
+
+**[The Case for Universal Basic Computing Power](https://arxiv.org/abs/2311.12872) (2023), Yue Zhu**
+
+Proposes free access to a set amount of computing. Consider what someone without tools, materials or customers could do with it.
 
 ## Checking forecasts and market responses
 

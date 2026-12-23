@@ -10,6 +10,8 @@ A useful test specifies what would alter the decision before results arrive. Com
 | --- | --- | --- |
 | Lower costs improve access | Invoices, waits, quality and family diaries | If extra work or rent absorbs savings, target the remaining constraint first |
 | Substitution threatens earnings | Paid hours per job, total orders and later pay | If durable new work restores earnings across affected groups, scale back permanent replacement income |
+| Useful work may not pay enough to live on | Hourly pay beside the rent for a machine giving the same result and the price of essentials | Where pay keeps covering essentials, favour help into the remaining work over a permanent replacement income |
+| Taxes favour machines over people | Effective tax rates on labour and equipment used for the same task | If the rates are already close, leave them and address the specific harm |
 | First jobs are disappearing | Applications, starts and later progression alongside earlier hiring trends | Where entry recovers and trainees can handle unfamiliar cases, reduce extra placement support |
 | A public payment reaches everyone who needs it | Eligible households paid before the bill, including first applicants, and income after work costs | Use targeted help where reach and timing match a broad advance at lower cost. Change withdrawal rules where taking work creates a loss |
 | Owning automation finances a growing share of assets | Follow original owners through sales and reinvestment, allowing for losses, skill, inheritance and new saving | Where the advantage fades on comparable risks and terms, reconsider intervention aimed at ownership alone |

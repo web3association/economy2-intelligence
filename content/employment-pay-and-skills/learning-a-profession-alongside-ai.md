@@ -21,7 +21,7 @@ For people changing occupation, [the number of real placements](education-qualif
 
 ## What if the first job disappears?
 
-A firm that stops taking apprentices can reduce employment without dismissing anyone. [US payroll evidence to June 2026](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf#page=3) puts employment among 22–25-year-olds in the two most exposed fifths of occupations about 11% below November 2022. For the same ages in the three least exposed fifths of occupations, employment grew about 10%. Relative to keeping pace with that group the gap is about 19%, since 0.89 divided by 1.10 is about 0.81.
+A firm that stops taking apprentices can reduce employment without dismissing anyone. [US payroll evidence to June 2026](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf#page=3) puts employment among 22–25-year-olds in the two most exposed fifths of occupations about 11% below November 2022. For the same ages in the three least exposed fifths of occupations, employment grew about 10%. Relative to keeping pace with that group the gap is about 19%, since 0.89 divided by 1.10 is about 0.81. The same paper finds no comparable gap among experienced workers and no evidence that jobs are disappearing across the economy as a whole.
 
 A [separate study using US workforce records](https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-27.pdf#page=2) also found fewer early hires, grouping 22–24-year-olds by industry and state. The hiring rate could recover while the number of hires stayed low because the workforce itself had shrunk. Both studies identify earlier shifts around the pandemic. Differences in education and remote work also complicate attributing the changes to AI.
 

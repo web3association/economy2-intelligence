@@ -44,6 +44,7 @@
 
 * [Productivity and the demand for labour](content/employment-pay-and-skills/productivity-and-the-demand-for-labour.md)
 * [Will new jobs replace those that disappear?](content/employment-pay-and-skills/will-new-jobs-replace-those-that-disappear.md)
+* [Will people still earn a living if machines are better at everything?](content/employment-pay-and-skills/if-machines-are-better-at-everything.md)
 * [Wages, bargaining power and labour's share of income](content/employment-pay-and-skills/wages-bargaining-power-and-labours-share-of-income.md)
 * [When do people prefer human work?](content/employment-pay-and-skills/when-do-people-prefer-human-work.md)
 * [Learning a profession alongside superintelligence](content/employment-pay-and-skills/learning-a-profession-alongside-ai.md)
@@ -124,6 +125,7 @@
 * [When many firms rely on one provider](content/the-economic-transition/when-many-firms-rely-on-one-provider.md)
 * [Signs to watch in the economy](content/the-economic-transition/signs-to-watch-in-the-economy.md)
 * [Preparing for different rates of change](content/the-economic-transition/preparing-for-different-rates-of-change.md)
+* [What can each of us do first?](content/the-economic-transition/what-can-each-of-us-do-first.md)
 * [How much ownership can spread in twenty years?](content/the-economic-transition/twenty-years-of-wider-ownership.md)
 * [Should the community borrow to buy the workshop?](content/the-economic-transition/borrowing-to-buy-a-workshop.md)
 

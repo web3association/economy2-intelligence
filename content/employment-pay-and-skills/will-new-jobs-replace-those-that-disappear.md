@@ -13,3 +13,5 @@ A cheaper journey can create work for guides at the destination. A new business 
 Suppose 100 posts disappear annually and new occupations create ten posts each month, 120 a year. If each cohort lasts only six months before substitution, those occupations support about 60 simultaneous posts once the pattern settles. Counting announcements would suggest a gain while missing the accumulating losses.
 
 Track vacancies filled, duration, earnings and movement out of work across successive cohorts. Jobs can persist where customers value particular people or where physical deployment is slow. The strongest case for preparing [income independent of jobs](../income-distribution-and-economic-independence/income-services-and-social-dividends-compared.md) arises when substitution reaches new tasks faster than durable opportunities appear.
+
+Even if machines did every task better, people could still find [something useful to do](if-machines-are-better-at-everything.md). The harder question is whether it would pay enough to live on.
