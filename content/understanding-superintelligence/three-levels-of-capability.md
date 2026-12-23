@@ -6,6 +6,14 @@ description: "A dated account of demonstrated abilities, plausible advances and 
 
 Evidence reviewed on 15 December 2026. The examples are dated observations under particular conditions. They give a lower bound on what has been demonstrated, with no claim to establish the best system available today. The [2026 AI Index](https://hai.stanford.edu/ai-index/2026-ai-index-report/technical-performance) surveys performance across a wider range of tests.
 
+Each level supports a different kind of decision.
+
+| Level | What it means | What it can justify |
+| --- | --- | --- |
+| Demonstrated | Someone has measured the result under stated conditions. | A trial or purchase for a similar task, with its own checks. |
+| Plausible next | The result extends something already demonstrated and still needs a fresh trial. | Preparations that are cheap to keep or easy to reverse. |
+| Assumed | One system judges better than leading specialists across unfamiliar fields, or robots can work in any setting. | A test of whether an arrangement would survive. It cannot support a date or a budget. |
+
 ## What has been demonstrated?
 
 | Labour | Task and evidence | Human involvement and limits |

@@ -10,6 +10,20 @@ A system can be the best available tool for one question and useless for the nex
 
 General intelligence implies an ability to carry knowledge between unfamiliar problems. A useful test would give a system a new brief, conflicting evidence and a chance to revise its answer after failure. A person might show that flexibility while still needing a specialist for much of the work.
 
+## How does this differ from AI and from intelligence?
+
+The three words do different jobs.
+
+* **Intelligence:** The broader capacity to learn, reason and solve problems. People have it, and so can teams and machines.
+* **Artificial intelligence (AI):** The field of research and the technologies it produces. It includes narrow tools, such as a spam filter, that no one would call superior to a person.
+* **Superintelligence:** A level of capability that some AI systems have reached. They work faster and at greater scale than unaided people across a wide range of intellectual tasks.
+
+Many writers reserve "superintelligence" for something stronger. [Nick Bostrom's definition](https://nickbostrom.com/superintelligence.html), first published in 1998, describes an intellect far ahead of the best human minds in almost every field, including scientific creativity, wisdom and social skills. None of the [results reviewed here](three-levels-of-capability.md#what-has-been-demonstrated) shows a system meeting that standard.
+
+The lower threshold is used here because prices and jobs can change long before a system reaches the higher one. A designer can lose commissions to a cheaper and faster service while still producing better work than it does. Starting from the stricter definition would leave out the years in which many of those losses occur.
+
+The choice has a cost. Saying that superintelligence is already available is a claim about speed, scale and range. It does not mean that the system judges better than an expert. Where an argument needs that stronger claim, treat it as an [assumption to be tested](three-levels-of-capability.md#what-could-follow).
+
 ## A demanding comparison
 
 Sustained performance beyond leading specialists across unfamiliar fields is a stronger claim. It needs a test of breadth as well as speed. Compare against experts with their usual tools, give both sides the same relevant information and include unfamiliar cases. An excellent average can hide failures in precisely the cases where expert help matters most.
