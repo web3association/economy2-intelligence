@@ -4,6 +4,8 @@ description: "A comparison of teachers, carers, artists and advisers under diffe
 
 # What if people still want human involvement?
 
+Some of them can have it, as long as staff are available and someone pays the extra cost. With a fixed budget the choice is who gets the scarce places and what to give up in return.
+
 Assume the same technical performance in every trial. Ask first what people prefer at equal prices and waits. Then vary the price, disclose who does the work and observe take-up. A family declining a service it cannot afford supplies little evidence about its preferences.
 
 ## One school, £12,000 and 100 pupils

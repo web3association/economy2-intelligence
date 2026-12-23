@@ -4,6 +4,8 @@ description: "How evidence on paid work bears on the risk of shortages and the t
 
 # Could secure income leave essential work undone?
 
+It could, where the work is hard to automate and few people want the shifts. The studies below found either a moderate fall in paid work or no overall change, and neither measured a particular essential service. Fund cover for that work before raising payments further, and keep the minimum that people already rely on.
+
 Someone who can afford to turn down a night shift may do so. That freedom is one reason to secure an income. A resident who needs help getting into bed still needs someone to come. The strongest objection arises when the work is necessary, hard to automate and difficult to staff even at higher pay.
 
 ## What has happened when people received cash?

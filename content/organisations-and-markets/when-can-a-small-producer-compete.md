@@ -4,6 +4,8 @@ description: "How access to tools, distribution, reputation and finance could le
 
 # When can a small producer compete?
 
+A small producer can compete when it can reach customers, pay for materials and show that it is reliable on terms close to those of larger rivals. Cheap software helps with the design work but leaves those obstacles in place.
+
 A joiner rents design software for £100 a month and competes with a chain that once had its own design department. The remaining obstacles are deposits for materials, access to customers and evidence that the firm will still be there to honour a guarantee.
 
 ## The price of losing access

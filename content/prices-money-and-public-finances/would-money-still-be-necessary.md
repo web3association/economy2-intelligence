@@ -4,6 +4,8 @@ description: "Where abundant supply might reduce the need for payment and how pe
 
 # Would money still be necessary?
 
+Probably, though for fewer things. Open access can replace individual charges where a service costs little to share. Money stays useful where something is scarce, comes from outside the community or lets people choose what the community does not offer.
+
 A freely accessible library can supply another digital plan without charging the next reader. Someone must still maintain the collection. A subscription, a public budget or voluntary work can cover that cost while access is free at the point of use.
 
 ## The last appointment on Friday

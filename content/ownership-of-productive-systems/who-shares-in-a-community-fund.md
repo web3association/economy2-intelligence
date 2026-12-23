@@ -4,6 +4,8 @@ description: "How residence, citizenship, past contributions and individual hold
 
 # Who shares in a community fund?
 
+A fund for local essentials should serve the people who live there, including children and newcomers. Those who invested their own savings under agreed terms should keep those claims if they move away.
+
 A town used local revenues to buy a workshop to keep repairs affordable. Twenty years later, some of those who paid have left, children have grown up and newcomers rely on the service. A permanent commitment to serve the town can survive a complete change of residents.
 
 ## Four people at the next distribution

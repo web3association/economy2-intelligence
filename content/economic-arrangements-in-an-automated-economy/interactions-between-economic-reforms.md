@@ -4,6 +4,8 @@ description: "How automated asset switching can affect demand for land and how t
 
 # How do economic reforms interact?
 
+One reform can strengthen or undermine another. A charge on holding money, for example, can encourage people to buy land unless land carries a charge as well.
+
 An agent can save its owner money by moving a balance into another asset. Whether anyone gains a new home or a more productive workshop depends on what the money finances. Buying an existing plot transfers the currency to the seller. With a fixed currency stock and both parties in the same rate band, the transfer changes who pays the charge while leaving the total due unchanged.
 
 ## Keep £10,000 or buy a plot?

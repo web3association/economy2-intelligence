@@ -4,6 +4,8 @@ description: "How access to capital, energy, skills and infrastructure could cha
 
 # Who gains across countries?
 
+A country gains when it can use cheaper services and still earn enough abroad to pay for its imports. A country that loses its export earnings, or pays most of the profit to foreign owners, can fall behind even as prices fall.
+
 A country importing design services for £10 million switches to an overseas model costing £2 million. If domestic firms keep producing the same goods, the country releases £8 million for other purchases. Another country that exported those design services may lose both earnings and a route into skilled employment.
 
 Suppose the importing country also loses £9 million of receipts from exporting routine accounting services. Other things equal, it now has £1 million less available for foreign purchases. A government can compensate displaced workers in domestic money. It still needs to earn, borrow or draw down enough foreign currency to keep importing parts if suppliers require it. A loan can bridge a temporary interruption but adds repayments to future import needs.

@@ -4,6 +4,8 @@ description: "How unsold goods, debt and falling prices affect the income availa
 
 # What if buyers spend less than firms expect?
 
+Unsold goods pile up. Firms can then produce less, cut prices or lend to their customers, and each response passes the loss to someone. If buyers still lack a continuing income, the gap returns the following month.
+
 Take the [£100,000 economy](who-buys-the-output.md) after automation with no tax or transfer. Firms plan £90,000 of consumer goods and £10,000 of new equipment. Households spend all £30,000 of wages. Owners plan to spend £40,000 of an expected £60,000 dividend. They want to set £20,000 aside.
 
 ## The first month

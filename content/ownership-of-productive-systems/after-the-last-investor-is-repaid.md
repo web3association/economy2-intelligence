@@ -4,6 +4,8 @@ description: "How an automated workshop can reward investment for a limited peri
 
 # Who receives the surplus after the last investor is repaid?
 
+Once investors have received the return they agreed, the surplus should benefit the people the asset serves. That can mean lower prices, extra capacity or a wider distribution. Agree the terms before anyone invests, because a limit that deters investors leaves nothing to share.
+
 A workshop makes replacement parts for homes. Its machines take orders, inspect finished parts and arrange their own servicing. The founders have retired. Even [a firm with few employees](../organisations-and-markets/organisations-with-few-employees.md) needs someone to honour yesterday's guarantees. Past orders have almost covered the agreed return to investors. Should next year's customers keep paying the same price?
 
 A right to repayment, a right to use a workshop and a vote on its future can end on different dates. Agree what happens to each before accepting investment. Honour existing agreements, including claims that survive a change of owner.

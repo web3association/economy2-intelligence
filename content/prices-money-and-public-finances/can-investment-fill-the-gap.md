@@ -4,6 +4,8 @@ description: "When investment can put savings to use and why building more machi
 
 # Can investment fill the gap in spending?
 
+It can, while there is something worth building and enough paying customers to use it. Buying an existing asset does not fill the gap unless the seller spends the money on new output. Once a backlog clears, new orders have to come from somewhere else.
+
 A town needs accessible homes. Households want to save £20,000 this month. A workshop can borrow that sum to build a second fitting machine. If equipment makers can use the time and materials released by lower consumer orders, the investment can keep production going.
 
 ## Match the saving to a purchase

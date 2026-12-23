@@ -4,6 +4,8 @@ description: "How a common owner can combine control over income, essential serv
 
 # Could public ownership concentrate more power?
 
+Yes, if the same institution owns a service, approves its competitors and pays residents from its profits. Separate those powers before giving it more assets.
+
 A public fund owns the only workshop, finances a resident dividend and certifies every approved repair. It can keep a remote district supplied even when serving it makes a loss. It can also refuse to certify a cheaper rival. Residents who want lower repair bills risk losing dividend income if the rival succeeds.
 
 ## Who would vote for cheaper repairs?

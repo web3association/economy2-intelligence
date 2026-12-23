@@ -4,6 +4,8 @@ description: "How competition, contracts and scarce inputs divide the gains betw
 
 # Who keeps the saving?
 
+The saving goes to whoever is in the stronger bargaining position. Customers keep it when several firms compete for their order. A sole supplier, scarce staff, a software provider or a landowner can take it instead.
+
 The builder's [cost falls from £2,600 to £2,460](what-does-it-cost-to-complete-a-task.md). A household receives the saving only if the price or quality changes. These are alternative bargains for one job. The site premium applies only where a buyer is also bidding for a property.
 
 | Arrangement | Building price | Extra site payment | Margin after direct costs |

@@ -4,6 +4,8 @@ description: "A comparison at equal quality that includes equipment, energy, sup
 
 # What does it cost to complete a task?
 
+The full cost of a task includes every failed attempt, check and correction, along with the time the customer spends. The quoted price can leave some of that out.
+
 Two builders promise the same usable entrance, finish, handover date and return visit if it fails inspection. These illustrative quotes use £40 per paid hour including employment costs. Materials and ordinary equipment are identical. The assisted quote includes an extra review beyond the [33 hours in the first example](../introduction/a-simple-worked-example.md).
 
 | Item | Conventional | Assisted |

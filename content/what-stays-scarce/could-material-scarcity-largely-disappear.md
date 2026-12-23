@@ -4,6 +4,8 @@ description: "Which limits arise from physical supply, exclusive access or colle
 
 # Could material scarcity largely disappear?
 
+It could for particular goods, if everyone can obtain enough without waiting or displacing someone else. Some land, some natural resources and particular people's time would stay scarce. Rising expectations could also absorb part of the gain.
+
 Imagine a settlement where every household can obtain food, clothing and a comfortable home without waiting or giving up anything else it values. That would be a substantial kind of material abundance even if a beachfront plot and an evening with a celebrated musician remained hard to obtain.
 
 ## Which limits would survive?

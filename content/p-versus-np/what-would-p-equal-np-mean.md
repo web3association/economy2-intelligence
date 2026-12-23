@@ -4,6 +4,8 @@ description: "How finding a solution differs from checking it, what a proof coul
 
 # What would P = NP mean?
 
+P = NP would mean that a computer could efficiently solve every yes-or-no problem whose yes answers it can efficiently check. Finding a workable design might then cost little more than checking one. It might also change nothing in practice, because a method can be efficient in the mathematical sense and still be too slow to use.
+
 Give an engineer a proposed circuit and a list of tests. She can check that it passes all of them in an afternoon. It took a team a year to find that circuit. How much of the year could she save if finding a design became much closer in cost to checking one?
 
 Now change her task. She must choose the tests that will tell her whether the circuit will last twenty years in a humid workshop. Even a perfect answer to her first question could leave the second one open.

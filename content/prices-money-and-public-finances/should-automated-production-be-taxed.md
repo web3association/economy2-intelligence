@@ -4,6 +4,8 @@ description: "The arguments for and against taxing equipment, computing use or r
 
 # Should automated production be taxed?
 
+A special tax on machines is rarely the best first step. Remove any tax advantage that machines already have over people, then tax the particular harm, scarce resource or excess return. A temporary levy can be justified where a sudden change imposes costs that notice and support cannot prevent more cheaply.
+
 A levy on each machine could finance support in places losing jobs. It could also make a lifting device more expensive for a worker who needs it. Counting machines is a poor proxy for the earnings displaced when the same device can assist a team or replace it.
 
 ## Do existing taxes already favour machines?

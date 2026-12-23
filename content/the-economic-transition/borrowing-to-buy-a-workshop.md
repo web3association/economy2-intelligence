@@ -4,6 +4,8 @@ description: "What immediate control costs, who covers losses and how a fall in 
 
 # Should the community borrow to buy the workshop?
 
+Only if early control is worth the risk and something other than the workshop can cover the early bills. In this example the loan costs more than the workshop earns for the first fifteen years.
+
 A twenty-year wait for control may matter if the workshop can refuse essential repairs today. Take the [same £1 million workshop](twenty-years-of-wider-ownership.md). A community trust borrows the purchase price at 4% fixed interest on the opening balance. It repays £50,000 of principal each year. The sellers receive £1 million immediately.
 
 ## The bill arrives before the dividend

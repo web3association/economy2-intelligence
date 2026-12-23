@@ -4,6 +4,8 @@ description: "How ownership of models, data, machinery, electricity supplies and
 
 # Who owns productive systems?
 
+Several parties usually own different parts of one system, such as the model, the computers, the site and the machine. Income and control tend to go to whoever owns the part that others cannot replace.
+
 A builder can use a design system every day without owning any part of it. To find who benefits, follow one layout from the examples used in training to the completed entrance. The rights below are illustrative contract terms.
 
 | Asset | Who uses it and who may exclude others | Income, transfer and changes |

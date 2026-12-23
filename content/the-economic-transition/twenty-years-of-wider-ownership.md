@@ -4,6 +4,8 @@ description: "A comparison of household saving, gradual community purchases, bor
 
 # How much ownership can spread in twenty years?
 
+In this example, a community spending £50,000 a year could buy the whole of a £1 million workshop within twenty years. Residents would have less to spend in the meantime, and the former owners could use the payments to buy other assets.
+
 Five of 100 households own a workshop worth £1 million. They agree to sell at that valuation, either immediately or in stages. The workshop earns £60,000 a year after upkeep and replacement. Assume constant prices, no fees or taxes and equal rights per share. These are illustrative terms. A seller expecting rapidly rising profits may demand much more.
 
 ## Buy in stages

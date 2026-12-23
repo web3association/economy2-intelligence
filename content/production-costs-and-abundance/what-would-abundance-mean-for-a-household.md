@@ -4,6 +4,8 @@ description: "How to compare prices, waiting times, access and quality when the 
 
 # What would abundance mean for a household?
 
+Abundance means that a household can get what it needs promptly, without a substantial sacrifice and without displacing someone else. A lower price helps only if the household can pay it and someone can do the work in time.
+
 A family has £250 a month left after essential bills and needs a £3,000 adaptation. With fixed quotes, no interest and no charges it can save the price in twelve months. Cutting the quote to £2,860 still requires a twelfth monthly payment. A six-month installation queue may matter more. If the supplier needs full payment to reserve a slot, the family waits eighteen months. If a booking is free and payment falls due at installation, it could book in month six and finish saving in month twelve.
 
 ## A household test for abundance

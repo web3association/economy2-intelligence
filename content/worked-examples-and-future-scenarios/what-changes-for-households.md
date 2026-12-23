@@ -4,6 +4,8 @@ description: "How a renter, an owner, a freelance designer and an unpaid carer f
 
 # What changes for households?
 
+The same change can leave one household better off and another worse off. Much depends on whether it rents its home, what work it sells and how much unpaid care it provides.
+
 Four households begin with £250 a month after essentials. Hold that starting position fixed to isolate the changes below. The numbers are separate illustrative experiences, not the average household in any forecast.
 
 | Household | Monthly change | New surplus | What cash misses |

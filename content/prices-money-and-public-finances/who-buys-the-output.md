@@ -4,6 +4,8 @@ description: "A closed economy in which household purchases, investment, taxes a
 
 # Who buys the output when earnings fall?
 
+Everything produced can still be sold if the income from producing it is spent, whether by households, firms or government. That does not mean that everyone can afford what they need. The way income is shared decides who goes without.
+
 Every country can hope to sell more abroad. The world as a whole needs buyers at home. Consider 100 households and firms that produce both consumer goods and new equipment. There are no imports or exports. Ignore wear for this one period. Count new equipment as investment and leave out intermediate purchases already included in the value of finished goods. The figures are thousands of pounds a month at unchanged prices.
 
 ## Two ways to sell the same output

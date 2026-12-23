@@ -4,6 +4,8 @@ description: "How technical ability, preference, willingness to pay and actual p
 
 # When do people prefer human work?
 
+People are most likely to want a person where trust, a relationship or clear responsibility is part of what they are buying. What they say and what they pay for can differ, so test the preference with real choices.
+
 A customer might trust a machine to compare quotations and insist that a named builder accept responsibility. A willingness to buy the combined service reveals little about how much the customer values either part.
 
 | Work | Hold constant | Vary |

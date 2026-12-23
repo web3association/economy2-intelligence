@@ -4,6 +4,8 @@ description: "How households can gain when machines earn little and what still h
 
 # What if competition eliminates the dividend?
 
+Lower prices help everyone who can still pay. A community that relies on machine profits to fund essentials loses that income at the same time. It then needs a claim on the power, sites and other inputs that remain scarce.
+
 A machine anyone can copy cheaply may be a poor investment and an excellent way to meet a need. If a community depends on its profits to fund essentials, falling prices can undermine the payment at the same time as they reduce the need for it.
 
 ## Follow the price and the payment together

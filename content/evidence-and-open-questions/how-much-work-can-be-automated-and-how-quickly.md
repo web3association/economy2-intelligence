@@ -4,6 +4,8 @@ description: "How estimates change when they account for all four types of labou
 
 # How much work can be automated, and how quickly?
 
+There is no reliable total. The hours saved can be far fewer than the hours a machine could technically handle, because cost, customer acceptance, deployment and review each reduce them.
+
 An occupation can be highly exposed to a technology while few of its paid hours disappear. The [ILO's 2025 index](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) places roughly one in four workers worldwide in an occupation with some exposure to generative AI. The highest exposure category accounts for 3.3% of employment. These are shares of employment in groups of occupations. To estimate hours saved inside any group requires a different calculation. Adoption, customer acceptance and staffing responses need separate observations.
 
 ## From potential to observed hours

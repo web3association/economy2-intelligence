@@ -4,6 +4,8 @@ description: "The case for delaying asset purchases when competition, new occupa
 
 # When would it be better to wait?
 
+Wait where renting keeps the options open, cheaper rivals are likely and an interruption would do little lasting harm. Do not wait before helping people who cannot meet this month's bills.
+
 Buying into today's leading supplier can leave the public paying yesterday's monopoly price for tomorrow's ordinary tool. The case for waiting is strongest where new entrants can reach customers, workers can move into better jobs and a short interruption would cause little lasting damage.
 
 ## Can human judgement become more valuable?

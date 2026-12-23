@@ -4,6 +4,8 @@ description: "How to assess the claims of creators, workers, researchers, invest
 
 # Whose past contributions made production possible?
 
+Usually a great many people, and no single sum can settle what each of them is owed. Recognition, payment and a vote on future use are separate claims, and each needs its own reason.
+
 A theatre uses a model shaped by earlier writing. Researchers devised the method, workers prepared examples, investors financed computing equipment and a community funded the venue. Crediting the final operator alone ignores much of what made the performance possible.
 
 ## What is each claim for?

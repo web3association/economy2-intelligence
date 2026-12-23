@@ -4,6 +4,8 @@ description: "The strongest cases for widespread prosperity and concentrated own
 
 # Who will benefit from economic abundance?
 
+Many people could gain as customers while a few owners gain far more. Competition spreads the benefit where new firms can enter. Exclusive rights, scarce capacity and control of distribution can keep it in a few hands.
+
 The strongest case for widespread prosperity starts with competition. Once a useful design exists, another firm can sometimes supply it cheaply. Falling prices benefit even people who own no shares. New producers can use the same tools, existing workers can handle larger orders and customers can spend the saving elsewhere.
 
 ## Why ownership can still concentrate
