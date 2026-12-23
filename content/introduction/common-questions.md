@@ -12,6 +12,14 @@ Copying a layout might cost very little while the nearest suitable home attracts
 
 Only under restrictive assumptions. Double the orders and the original workforce could be fully occupied. Even then, a designer cannot necessarily fill a vacancy on site. [Demand and skills](../employment-pay-and-skills/productivity-and-the-demand-for-labour.md) determine who keeps working.
 
+## Has technology not always created new jobs?
+
+Past technology created [new occupations over decades](../employment-pay-and-skills/will-new-jobs-replace-those-that-disappear.md), and it may do so again. The difference this time would be a system that learns new tasks almost as fast as they appear. [New jobs would then be shorter-lived](../background/why-this-period-could-be-different.md). No one yet knows whether that will happen, so follow how long new jobs last and what they pay.
+
+## Could I still earn a living if machines were better at everything?
+
+You could probably find useful work, because machine time would be better spent elsewhere while it was scarce. If machines became cheap to rent, that work might [pay less than your essentials cost](../employment-pay-and-skills/if-machines-are-better-at-everything.md).
+
 ## Who will buy the output if earnings fall?
 
 Owners can consume more and firms can invest. If neither happens, [orders can fall short](../prices-money-and-public-finances/when-orders-fall-short.md). Even if every item sells, the [distribution of spending](../prices-money-and-public-finances/who-buys-the-output.md) can leave essentials beyond the reach of many households.
@@ -19,6 +27,10 @@ Owners can consume more and firms can invest. If neither happens, [orders can fa
 ## Would a basic income settle the question?
 
 Cash gives households choices. A family unable to book a carer may benefit more from a guaranteed visit. Compare [three ways to provide essentials](../income-distribution-and-economic-independence/income-services-and-social-dividends-compared.md) at the same cost.
+
+## Who would pay for guaranteed essentials?
+
+A mix of sources, because each can fall. Taxes on wages shrink as paid work does, and profits can disappear through competition or [be reported abroad](../income-distribution-and-economic-independence/who-gains-across-countries.md#what-if-the-owners-live-abroad). Charges on scarce sites and returns from public funds can help. [Test the whole budget](../prices-money-and-public-finances/a-public-budget-with-less-labour-income.md) before promising a permanent amount.
 
 ## What if I have never earned a wage?
 
@@ -32,9 +44,9 @@ The proposed minimum continues while the need lasts. People who want a job shoul
 
 Residents can [pool the cost of a design service](../ownership-of-productive-systems/concentration-and-independent-production.md#could-residents-make-their-own-alternative) if enough of them use it and installers will accept their plans. A free design library can coexist with paid installation.
 
-## Would money disappear?
+## Would people still need money?
 
-Where demand exceeds supply, communities still need [some way to allocate places](../prices-money-and-public-finances/would-money-still-be-necessary.md), even if everyone has enough to eat. [Follow the final payment](../prices-money-and-public-finances/would-money-still-be-necessary.md) through the district, its suppliers and a resident who wants to leave.
+Probably, even if a computer could plan production. A community might arrange repairs or lend spare tools without charging for every use, and [better planning](../p-versus-np/could-economic-planning-become-more-effective-than-markets.md) could make that easier. Where demand exceeds supply it still needs [some way to allocate places](../prices-money-and-public-finances/would-money-still-be-necessary.md). People may also want savings, a common measure of prices and a way to buy something the shared plan leaves out. [Which forms of money survive](../p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md) depends on who will accept them.
 
 ## Could an agent earn enough on savings to replace lost pay?
 
@@ -63,7 +75,3 @@ Even [a proof of equality](../p-versus-np/what-would-p-equal-np-mean.md) could l
 ## Could a cryptocurrency survive if people stopped trusting transfers?
 
 Its members might agree on a record and a way to recognise future instructions. They might also keep the service while abandoning the coin. A new register could recognise a balance without restoring the freedom to transact independently. Follow [two claims to the same £100](../p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md#what-if-two-people-claim-the-same-100) and ask who can make both holders whole.
-
-## Would people still need money if a computer could plan production?
-
-A community might arrange repairs or allocate spare capacity without charging for every use. [Competing plans](../p-versus-np/could-economic-planning-become-more-effective-than-markets.md) can make those options easier to compare. People may still want savings, a common measure of prices and a way to buy something the collective plan leaves out. [Which forms of money survive](../p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md) also depends on who will accept them.
