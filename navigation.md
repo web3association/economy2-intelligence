@@ -21,16 +21,6 @@
 * [Timelines and uncertainty](content/understanding-superintelligence/timelines-and-uncertainty.md)
 * [Capabilities, objectives and risks](content/understanding-superintelligence/capabilities-objectives-and-risks.md)
 
-## P = NP and the economy
-
-* [What would P = NP mean?](content/p-versus-np/what-would-p-equal-np-mean.md)
-* [How much faster could humanity make progress?](content/p-versus-np/how-much-faster-could-humanity-make-progress.md)
-* [Could computational breakthroughs accelerate full automation?](content/p-versus-np/could-computational-breakthroughs-accelerate-full-automation.md)
-* [Could economic planning become more effective than markets?](content/p-versus-np/could-economic-planning-become-more-effective-than-markets.md)
-* [What happens if existing digital security becomes unreliable?](content/p-versus-np/what-happens-if-existing-digital-security-becomes-unreliable.md)
-* [Could money and cryptocurrency networks need to be reinvented?](content/p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md)
-* [What if productive abundance and financial disruption arrive together?](content/p-versus-np/what-if-abundance-and-financial-disruption-arrive-together.md)
-
 ## Four types of labour
 
 * [Four types of labour in one job](content/four-types-of-labour/four-types-of-labour-in-one-job.md)
@@ -136,6 +126,16 @@
 * [Preparing for different rates of change](content/the-economic-transition/preparing-for-different-rates-of-change.md)
 * [How much ownership can spread in twenty years?](content/the-economic-transition/twenty-years-of-wider-ownership.md)
 * [Should the community borrow to buy the workshop?](content/the-economic-transition/borrowing-to-buy-a-workshop.md)
+
+## P = NP and the economy
+
+* [What would P = NP mean?](content/p-versus-np/what-would-p-equal-np-mean.md)
+* [How much faster could humanity make progress?](content/p-versus-np/how-much-faster-could-humanity-make-progress.md)
+* [Could computational breakthroughs accelerate full automation?](content/p-versus-np/could-computational-breakthroughs-accelerate-full-automation.md)
+* [Could economic planning become more effective than markets?](content/p-versus-np/could-economic-planning-become-more-effective-than-markets.md)
+* [What happens if existing digital security becomes unreliable?](content/p-versus-np/what-happens-if-existing-digital-security-becomes-unreliable.md)
+* [Could money and cryptocurrency networks need to be reinvented?](content/p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md)
+* [What if productive abundance and financial disruption arrive together?](content/p-versus-np/what-if-abundance-and-financial-disruption-arrive-together.md)
 
 ## Worked examples and future scenarios
 

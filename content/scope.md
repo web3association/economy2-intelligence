@@ -4,7 +4,6 @@
 
 * **Introduction:** The economic argument, a building firm and [common questions](introduction/common-questions.md) about prices, work and income.
 * **Understanding superintelligence:** Where [current systems](understanding-superintelligence/what-is-superintelligence.md) save time, how to check the quality of a result and why [calculation](understanding-superintelligence/what-if-finding-a-solution-becomes-cheap.md) and physical work can advance at different speeds.
-* **P = NP and the economy:** [What a mathematical result could establish](p-versus-np/what-would-p-equal-np-mean.md), how much faster invention and automation could become, what might survive a [loss of confidence in payments and cryptocurrency networks](p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md) and [four futures for production and access to essentials](p-versus-np/what-if-abundance-and-financial-disruption-arrive-together.md).
 * **Four types of labour:** How tasks change when machines can assist with analysis, physical effort, creative expression and human interaction.
 * **Production, costs and abundance:** How savings move through production and why a lower cost need not mean a lower price.
 * **Employment, pay and skills:** How changing demand for each type of labour affects employment, earnings, learning and working time.
@@ -16,6 +15,7 @@
 * **Prices, money and public finances:** How public budgets, spending and investment change when earnings fall and firms cannot rely on exports.
 * **Economic arrangements in an automated economy:** How ownership and distribution affect independence, and how charges on money and land interact.
 * **The economic transition:** How to reach households before bills fall due, cover people who never find their first job, keep services running and finance wider ownership over twenty years.
+* **P = NP and the economy:** [What a mathematical result could establish](p-versus-np/what-would-p-equal-np-mean.md), how much faster invention and automation could become, what might survive a [loss of confidence in payments and cryptocurrency networks](p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md) and [four futures for production and access to essentials](p-versus-np/what-if-abundance-and-financial-disruption-arrive-together.md).
 * **Worked examples and future scenarios:** Gradual adoption, widely shared or concentrated gains, production without wages or profits and [four combinations of planning costs and digital trust](worked-examples-and-future-scenarios/how-to-compare-the-scenarios.md).
 * **Evidence and open questions:** Evidence on productivity and employment, the risks of acting early and objections to secure income and public ownership.
 * **Background:** How earlier changes in technology affected economic life and expectations about work.
