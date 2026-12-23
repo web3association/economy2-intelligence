@@ -16,6 +16,6 @@ If the alternative is also unavailable in half the interruptions and avoids no l
 * **Uneven progress.** Target bridging income and placements where hours disappear. Expand scarce installation and care capacity.
 * **Rapid substitution.** If earnings and revenue fall together, activate agreed income protection and reassess [the public budget](../prices-money-and-public-finances/a-public-budget-with-less-labour-income.md) before temporary arrangements run out.
 
-Check changes together before the next payment falls due. Two adjustments can each stay within their limits yet [break a household guarantee](https://intelligence.politics2.org/control-of-advanced-intelligence/oversight-and-accountability). Give each measure a review date and name who can pause it. [Economic indicators](signs-to-watch-in-the-economy.md) should trigger investigation.
+Check changes together before the next payment falls due. Two adjustments can each stay within their limits yet break a household guarantee. Give each measure a review date and name who can pause it. [Economic indicators](signs-to-watch-in-the-economy.md) should trigger investigation.
 
 End a temporary bridge when reliable income or lower bills close the measured gap. If households can meet current bills but cannot clear debts accumulated during the transition, assess that loss separately. Repeated extensions may be evidence that the source of income needs to change.

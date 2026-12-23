@@ -1,5 +1,5 @@
 ---
-description: "How computing power, data, better methods and AI-assisted research could accelerate progress, and what could slow it down."
+description: "How computing power, data, better methods and research using superintelligence could accelerate progress, and what could slow it down."
 ---
 
 # How intelligence could improve

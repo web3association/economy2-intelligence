@@ -56,7 +56,7 @@
 * [Will new jobs replace those that disappear?](content/employment-pay-and-skills/will-new-jobs-replace-those-that-disappear.md)
 * [Wages, bargaining power and labour's share of income](content/employment-pay-and-skills/wages-bargaining-power-and-labours-share-of-income.md)
 * [When do people prefer human work?](content/employment-pay-and-skills/when-do-people-prefer-human-work.md)
-* [Learning a profession alongside AI](content/employment-pay-and-skills/learning-a-profession-alongside-ai.md)
+* [Learning a profession alongside superintelligence](content/employment-pay-and-skills/learning-a-profession-alongside-ai.md)
 * [Education, qualifications and retraining](content/employment-pay-and-skills/education-qualifications-and-retraining.md)
 * [Working less and sharing work](content/employment-pay-and-skills/working-less-and-sharing-work.md)
 
@@ -71,7 +71,7 @@
 
 * [AI agents as buyers and sellers](content/organisations-and-markets/ai-agents-as-buyers-and-sellers.md)
 * [Organisations with few employees](content/organisations-and-markets/organisations-with-few-employees.md)
-* [Markets with AI on every side](content/organisations-and-markets/markets-with-ai-on-every-side.md)
+* [Markets with superintelligence on every side](content/organisations-and-markets/markets-with-ai-on-every-side.md)
 * [What happens when many agents act on the same forecast?](content/organisations-and-markets/acting-on-the-same-forecast.md)
 * [Who gains from better access to intelligence?](content/organisations-and-markets/unequal-access-to-intelligence.md)
 * [Trust, fraud and verification](content/organisations-and-markets/trust-fraud-and-verification.md)

@@ -12,6 +12,6 @@ A town promises 100 weekly visits. Its teams can deliver 90. Free access leaves 
 
 Suppose each extra visit costs £60 and an independent team needs another £200 a week to remain available. Filling the ten missing places costs £800 a week. If that team would otherwise visit eight households in the next town, only two visits have been added across both towns. Ask who will cover the other eight before claiming the shortage has gone.
 
-Pooling demand can make provision viable in a small settlement. A single standard package can also force someone to accept an unfamiliar carer or unsuitable time. Let people choose among workable arrangements and reach [someone who can change a decision](https://intelligence.politics2.org/the-state-and-public-institutions/access-to-a-person-and-effective-redress).
+Pooling demand can make provision viable in a small settlement. A single standard package can also force someone to accept an unfamiliar carer or unsuitable time. Let people choose among workable arrangements and reach someone who can change a decision.
 
 Compare the public cost and household time with a cash payment buying equivalent care. Where suppliers are plentiful and preferences vary, [cash](universal-basic-income.md) may give more freedom. Where an expensive standby team serves people with unpredictable needs, sharing that cost can protect households that could never finance it alone.

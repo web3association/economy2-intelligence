@@ -31,7 +31,7 @@ Now suppose the shop has delivered but all the records of acceptance come from t
 
 The books balance whichever party wins. They cannot decide the dispute. Reversing every challenged sale would leave the shop exposed after delivery. Accepting every entry would let a service impose a loss on someone who gave no permission.
 
-Suppose Alice needs the £80 for groceries and the shop needs it to pay staff. A guarantee fund could transfer £80 of its own money to Alice. The two accounts gain £80 between them and the fund has £80 less. If 10,000 such claims arise before any are settled, the fund needs £800,000 available. The eventual loss depends on what it can recover. Explain who must repay interim support and when, and let both parties [challenge the evidence](https://intelligence.politics2.org/control-of-advanced-intelligence/accountability-for-agents).
+Suppose Alice needs the £80 for groceries and the shop needs it to pay staff. A guarantee fund could transfer £80 of its own money to Alice. The two accounts gain £80 between them and the fund has £80 less. If 10,000 such claims arise before any are settled, the fund needs £800,000 available. The eventual loss depends on what it can recover. Explain who must repay interim support and when, and let both parties challenge the evidence.
 
 ## Whose £80 is it after the hearing?
 
@@ -53,7 +53,7 @@ The [Financial Stability Board's ninth recommendation for global stablecoins](ht
 
 If participants also disagree over which transfers took place, adopting an earlier record could take the shop's proceeds away after delivery. Accepting the latest record could leave Alice with a loss she never authorised. Compensation can protect both parties only if someone else bears the cost. If they learn of the problem in time, agree how to carry existing claims into a replacement service before further payments fall due.
 
-If two groups recognise different balances, ask which ones suppliers will accept for groceries tomorrow. The group that controls [recognition of the replacement records](https://intelligence.politics2.org/control-of-advanced-intelligence/who-can-restore-authority-when-digital-evidence-is-disputed) can influence trade even if anyone is free to operate the network.
+If two groups recognise different balances, ask which ones suppliers will accept for groceries tomorrow. The group that controls recognition of the replacement records can influence trade even if anyone is free to operate the network.
 
 ## When one delayed order holds up the next
 

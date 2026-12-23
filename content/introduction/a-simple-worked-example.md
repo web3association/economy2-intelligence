@@ -22,7 +22,7 @@ Suppose the family cannot spare the two extra hours. The builder could offer a f
 
 At £40 an hour the firm saves £240 after review. If tools, energy and corrections cost £100 extra, the saving is £140. Passing it all on cuts the quote to £2,860. With the extra help the bill would be £2,940, saving £60. A fixed price agreed before the change could leave the bill unchanged.
 
-The [itemised quotes](../production-costs-and-abundance/what-does-it-cost-to-complete-a-task.md) include a failed attempt. The [gradual adoption case](../worked-examples-and-future-scenarios/an-economy-with-gradual-automation.md) changes installation time and pay. The [public service comparison](https://intelligence.politics2.org/introduction/a-simple-worked-example) asks who can authorise another design.
+The [itemised quotes](../production-costs-and-abundance/what-does-it-cost-to-complete-a-task.md) include a failed attempt. The [gradual adoption case](../worked-examples-and-future-scenarios/an-economy-with-gradual-automation.md) changes installation time and pay.
 
 ## Can the family afford the cheaper job?
 

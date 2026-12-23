@@ -16,7 +16,7 @@ Assume the same technical performance in every trial. Ask first what people pref
 
 If 80 families request a teacher, the third plan leaves 30 requests unmet. Meeting all 80 requests at these prices costs £14,400 for teachers and £1,200 for the other twenty pupils, £3,600 above budget. That is £120 to convert each of thirty places. Family top-ups of that amount could fund the difference if teachers have spare hours. If there are only fifty teacher places, the same money can change who attends without adding a single place.
 
-Compare a lottery with priority for additional needs and with personal top-ups. Track time parents spend helping, continuity and learning after assistance ends. The [community decision](https://intelligence.politics2.org/worked-examples-and-future-scenarios/a-community-decides-how-to-teach-its-children) also varies control of the curriculum.
+Compare a lottery with priority for additional needs and with personal top-ups. Track time parents spend helping, continuity and learning after assistance ends. Who controls the curriculum is a separate question.
 
 ## Three other purchases
 

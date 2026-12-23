@@ -12,6 +12,6 @@ Suppose the importing country also loses £9 million of receipts from exporting 
 
 Cheap translation and research could help a smaller producer reach foreign customers. Reliable electricity, equipment finance and people able to maintain machinery may still limit entry. A country with low-cost power could host facilities while most profit flows to overseas owners. Compare domestic wages, tax receipts and net payments abroad with the value of exports.
 
-Building a national alternative could keep expertise at home but use more resources than importing the service. Shared procurement could divide fixed costs across countries while retaining local knowledge. Include [what happens if access ends](https://intelligence.politics2.org/nations-and-international-relations/dependence-on-foreign-ai-providers) before selecting the cheapest bid.
+Building a national alternative could keep expertise at home but use more resources than importing the service. Shared procurement could divide fixed costs across countries while retaining local knowledge. Include what happens if access ends before selecting the cheapest bid.
 
 Measure outcomes for importers, displaced workers and owners separately. Falling international prices can narrow differences in consumption while increasing differences in the assets countries control.

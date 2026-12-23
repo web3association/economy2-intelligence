@@ -22,4 +22,4 @@ Equal notice helps with the first advantage. An independent forecast can address
 
 A public adviser can give people a credible second view. Its independence is especially important where the authority operating it is also the buyer. Publish disagreements and let people commission a competing assessment. If the price gap survives equal information, look next at [ownership and the ability to produce independently](../ownership-of-productive-systems/concentration-and-independent-production.md).
 
-A resident challenging a transport plan faces a [similar test](https://intelligence.politics2.org/democracy-and-public-debate/should-everyone-have-access-to-advanced-intelligence). Who controls which alternatives get heard?
+A resident challenging a transport plan faces a similar test. Who controls which alternatives get heard?

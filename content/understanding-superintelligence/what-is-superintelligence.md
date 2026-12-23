@@ -14,7 +14,7 @@ General intelligence implies an ability to carry knowledge between unfamiliar pr
 
 Sustained performance beyond leading specialists across unfamiliar fields is a stronger claim. It needs a test of breadth as well as speed. Compare against experts with their usual tools, give both sides the same relevant information and include unfamiliar cases. An excellent average can hide failures in precisely the cases where expert help matters most.
 
-Planning a factory and [physically building it](ai-agents-robots-and-physical-work.md) require different capacities. Neither establishes consciousness, moral standing or a right to decide on behalf of others. Even a working assumption of superior reasoning leaves those [political questions](https://intelligence.politics2.org/introduction/superintelligence-in-brief) open.
+Planning a factory and [physically building it](ai-agents-robots-and-physical-work.md) require different capacities. Neither establishes consciousness, moral standing or a right to decide on behalf of others. Even a working assumption of superior reasoning leaves those political questions open.
 
 The [dated comparison](three-levels-of-capability.md) separates measured results from the assumptions needed to explore more distant possibilities. The [history of AI](../background/a-short-history-of-artificial-intelligence.md) helps explain why [further improvements](how-intelligence-could-improve.md) and [widespread adoption](timelines-and-uncertainty.md) can follow different timetables.
 

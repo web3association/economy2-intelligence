@@ -23,9 +23,9 @@ If technical progress stalls at 34 paid hours per home, ten jobs still need 340 
 
 ## Four ways to provide each service
 
-A company can reserve scarce appointments for its highest bidders. A national service could prioritise urgent needs, independent local firms could vary the service and a partnership of countries could share spare capacity. None of those arrangements creates another fitting crew immediately. The practical advantage depends on [who can change an allocation](https://intelligence.politics2.org/worked-examples-and-future-scenarios/who-controls-the-small-nations-service) and [what survives a loss of supply](https://intelligence.politics2.org/worked-examples-and-future-scenarios/what-happens-when-the-shared-provider-withdraws).
+A company can reserve scarce appointments for its highest bidders. A national service could prioritise urgent needs, independent local firms could vary the service and a partnership of countries could share spare capacity. None of those arrangements creates another fitting crew immediately. The practical advantage depends on who can change an allocation and [what survives a loss of supply](../the-economic-transition/when-many-firms-rely-on-one-provider.md).
 
-The [ownership and authority comparison](https://intelligence.politics2.org/worked-examples-and-future-scenarios/economic-ownership-and-political-authority) separates a financial stake from the power to choose.
+A financial stake and the power to choose can belong to different people. Compare [what each protects after a refusal](../income-distribution-and-economic-independence/economic-dependence-and-independence.md).
 
 ## Four scenarios for planning and digital trust
 
@@ -54,7 +54,7 @@ Suppose an independent officer can settle two of the three cases by Friday. Now 
 
 Compare the cost of employing the officer with the delays avoided. Assume for illustration that each check costs £50 and the saving from avoiding a week's delay is £90 per home. The first two checks cost £100 and save £180. Suppose a third check can also be arranged by Friday at the same price. With the better timetable it saves another £90 at a cost of £50. If the alternative is to keep the old timetable and pay for two checks, the town can justify up to £40 extra for the better planner on the strength of that tenth job alone. Include the cost of any other uses of the service and the different consequences of leaving each household waiting.
 
-Keep the £1,400 for two £700 reviews of disputed designs. If the council uses £150 of it for payment checks, only £1,250 remains. It needs £150 from elsewhere to keep both reviews available. [Who can release the money](https://intelligence.politics2.org/worked-examples-and-future-scenarios/applying-the-shared-economic-assumptions) matters as much as the total budget.
+Keep the £1,400 for two £700 reviews of disputed designs. If the council uses £150 of it for payment checks, only £1,250 remains. It needs £150 from elsewhere to keep both reviews available. Who can release the money matters as much as the total budget.
 
 ## Can the town afford ten homes and every review?
 
@@ -65,7 +65,7 @@ Now put all the costs in one £30,000 budget. Three families need a design revie
 | £2,860 | £30,850 | £850 | £27,990 |
 | £3,060 after a [supplier increase](../the-economic-transition/when-many-firms-rely-on-one-provider.md) | £32,850 | £2,850 | £29,790 |
 
-In the second row, delaying one installation leaves £210 unspent today and £3,060 still owed for that home. The funding gap remains £2,850 if the £210 carries over. A delay can solve a shortage of time without saving a pound. Seek an authorised transfer or a cheaper offer meeting the same standard. If neither is available, publish which commitment cannot be met and the cost and priority of clearing it. The [political choice](https://intelligence.politics2.org/worked-examples-and-future-scenarios/applying-the-shared-economic-assumptions#who-can-authorise-the-extra-cost) concerns who can change the budget or the order in which people receive help.
+In the second row, delaying one installation leaves £210 unspent today and £3,060 still owed for that home. The funding gap remains £2,850 if the £210 carries over. A delay can solve a shortage of time without saving a pound. Seek an authorised transfer or a cheaper offer meeting the same standard. If neither is available, publish which commitment cannot be met and the cost and priority of clearing it. The political choice concerns who can change the budget or the order in which people receive help.
 
 ## What if the disruption lasts a year?
 

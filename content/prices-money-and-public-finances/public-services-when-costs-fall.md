@@ -12,7 +12,7 @@ A teacher saving two hours on preparation might spend them with pupils. A care c
 
 Separate extra demand from repeat applications caused by mistakes. Check whether previously excluded residents now receive a service and whether the quality of each decision holds. More appeals could mean more errors or an easier route to challenge them. Sample notices nobody challenged. A single faulty rule could overcharge thousands of people who trust the figure. Find everyone affected, correct the notices and include that work in the service cost.
 
-Build a funding estimate from fixed commitments, costs per case and realistic demand. Include the cost of [effective redress](https://intelligence.politics2.org/the-state-and-public-institutions/access-to-a-person-and-effective-redress). Treat improvements to access as benefits even if they cannot close a [revenue gap](a-public-budget-with-less-labour-income.md).
+Build a funding estimate from fixed commitments, costs per case and realistic demand. Include the cost of effective redress. Treat improvements to access as benefits even if they cannot close a [revenue gap](a-public-budget-with-less-labour-income.md).
 
 ## How small could the tax bill become?
 

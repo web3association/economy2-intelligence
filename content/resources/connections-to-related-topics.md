@@ -11,14 +11,13 @@ A cheaper task can change the value of a site, the terms of a job and who contro
 
 ## Politics2
 
-* [Intelligence](https://intelligence.politics2.org/worked-examples-and-future-scenarios/economic-ownership-and-political-authority) compares ownership with the power to set collective priorities. The [small nation's service](https://intelligence.politics2.org/introduction/a-simple-worked-example) follows the home adaptation from a resident's point of view.
 * [Governance](https://governance.politics2.org/superintelligence-and-public-decisions/mandates-objectives-limits-and-when-to-return-to-people) explains how people can limit and withdraw a system's authority to act on a public decision.
 * [Identity](https://identity.politics2.org) asks what a buyer has authorised [an agent](../organisations-and-markets/ai-agents-as-buyers-and-sellers.md) to do and how to withdraw permission.
 * [Law](https://law.politics2.org) considers who should put things right when an agent acts beyond that permission.
 
 ## Web3 Treasuries
 
-* [Treasuries](https://docs.web3treasuries.org/problems-and-opportunities/what-would-p-equal-np-change-for-a-treasury) follows a network that must pay for continuing work while its reserves or the authority to spend them are in doubt. Compare a network's obligations to contributors with [a household's claim to a balance](../p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md).
+* [Treasuries](https://docs.web3treasuries.org) examines how a network can hold reserves and keep paying for essential work. Compare a network's obligations to contributors with [a household's claim to a balance](../p-versus-np/could-money-and-cryptocurrency-networks-need-to-be-reinvented.md).
 
 ## Each case stands on its own
 

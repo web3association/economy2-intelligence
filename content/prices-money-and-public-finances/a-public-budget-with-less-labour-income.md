@@ -26,7 +26,7 @@ Divide transition amounts by 0.95. Receipts buy £160 million in base-year goods
 
 Only £18 million of the transition gap is explicitly temporary expenditure. If [later demand raises service costs](public-services-when-costs-fall.md) from £120 million to £135 million, the lasting nominal gap doubles to £30 million. An extra £75 million in taxable profit instead closes the original £15 million gap at 20%.
 
-A public stake earning £15 million net could also close it, provided purchase costs and forgone receipts are included. [Dependence on public production](https://intelligence.politics2.org/the-state-and-public-institutions/when-governments-depend-less-on-taxpayers) raises questions about accountability even when the accounts balance.
+A public stake earning £15 million net could also close it, provided purchase costs and forgone receipts are included. Dependence on public production raises questions about accountability even when the accounts balance.
 
 A third option is to change the [mix of taxes](public-revenue-when-work-changes.md). The case for a [special levy on automation](should-automated-production-be-taxed.md) depends partly on who bears the cost. Suppose additional site receipts bring in £12 million and charges on extraction and harm another £5 million, with £2 million spent on assessment and collection. That covers £15 million beyond the receipts already counted. If cleaner production cuts the £5 million to £2 million, the budget is £3 million short again.
 

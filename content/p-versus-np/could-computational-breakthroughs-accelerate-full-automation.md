@@ -12,7 +12,7 @@ A practical consequence of [P = NP](what-would-p-equal-np-mean.md) could be much
 
 A system that can efficiently evaluate candidate programs or equipment designs could help develop its own successors. Better use of computing capacity could make larger experiments affordable. More capable machines could run some of those experiments and build the next generation of equipment. A small firm might be able to buy a capability that once required its own laboratory.
 
-Which tests should the system use? A machine learning to satisfy a benchmark may improve at the measured task whilst failing in unfamiliar circumstances. An efficient search for a model that fits past examples gives no assurance about next year's customers. New observations, independent tests and choices about acceptable risk still matter. Faster search could extend the reach of [current superintelligence](../understanding-superintelligence/what-is-superintelligence.md). It gives no date for machines to handle unfamiliar work as reliably as leading specialists.
+Which tests should the system use? A machine learning to satisfy a benchmark may improve at the measured task while failing in unfamiliar circumstances. An efficient search for a model that fits past examples gives no assurance about next year's customers. New observations, independent tests and choices about acceptable risk still matter. Faster search could extend the reach of [current superintelligence](../understanding-superintelligence/what-is-superintelligence.md). It gives no date for machines to handle unfamiliar work as reliably as leading specialists.
 
 ## How far could the work move to machines?
 

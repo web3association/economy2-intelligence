@@ -10,7 +10,7 @@ A small joinery firm lets an agent research fittings, order supplies and answer 
 
 A £480 offer with guaranteed delivery would have saved a £120 return visit. The cheaper order costs £580 in all. The owner knew the appointment mattered but never made it part of the instruction. If the supplier stated the date correctly, there is little reason to expect it to absorb the visit.
 
-Set out who can commit the firm, which exceptions go back to the owner and what the service provider agrees to cover if its system ignores a stated constraint. Give customers a [named contact for disputed promises](https://intelligence.politics2.org/control-of-advanced-intelligence/accountability-for-agents). Keep order histories in a form another service can use.
+Set out who can commit the firm, which exceptions go back to the owner and what the service provider agrees to cover if its system ignores a stated constraint. Give customers a named contact for disputed promises. Keep order histories in a form another service can use.
 
 If another agent can also spend £500, it might accept a binding £480 booking while the first spends £460. That commits £940. To limit total orders to £500, record unavoidable charges against one common balance or divide the allowance before either acts. A free reservation that expires unless confirmed uses none of the allowance. Check what remains before confirming it. Withdrawal must stop new orders across both services.
 

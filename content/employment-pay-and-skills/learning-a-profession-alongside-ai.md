@@ -2,7 +2,7 @@
 description: "How trainees could acquire judgement, practical skill and confidence when machines take on the tasks beginners once practised."
 ---
 
-# Learning a profession alongside AI
+# Learning a profession alongside superintelligence
 
 An apprentice once prepared estimates for a supervisor. Discovering why a price was wrong taught the apprentice which measurements to question. A training scheme built entirely around approving finished estimates could remove that practice while making the apprentice look productive sooner.
 

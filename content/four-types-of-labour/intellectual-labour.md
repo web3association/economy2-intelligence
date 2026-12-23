@@ -12,4 +12,4 @@ Where each claim points to an accessible record, a reviewer can sample the evide
 
 Cheaper analysis can make that second opinion affordable. It can also leave fewer people practising the work needed to challenge it. In [customer support research published in 2025](https://academic.oup.com/qje/article/140/2/889/7990658), less experienced workers gained more on average. That finding leaves open whether people can diagnose unfamiliar cases after the assistance is withdrawn.
 
-Value the change by the decisions improved and the time consumed by all reviewers. For an expensive, irreversible decision, [independent scrutiny](https://intelligence.politics2.org/intelligence-and-political-power/intellectual-labour-and-the-power-of-expertise) may be worth more than a faster first answer.
+Value the change by the decisions improved and the time consumed by all reviewers. For an expensive, irreversible decision, independent scrutiny may be worth more than a faster first answer.

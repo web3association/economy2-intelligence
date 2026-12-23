@@ -2,7 +2,7 @@
 description: "How automated search, negotiation and pricing could affect competition, coordination between sellers and the influence of intermediaries."
 ---
 
-# Markets with AI on every side
+# Markets with superintelligence on every side
 
 Every buyer's agent can compare a hundred quotes. Every seller's agent can revise its quote in response. If offers are comparable and switching is cheap, an expensive supplier may lose business almost immediately.
 

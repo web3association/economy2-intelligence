@@ -21,7 +21,7 @@ The length is measured against the size of the input. Polynomial time means that
 
 If P = NP, a computer could also find a suitable short schedule in polynomial time whenever one exists. That would change what can be guaranteed across a whole class of problems. Many particular factories already obtain excellent schedules. The prize there depends on how much better the result is than the best plan they can get today.
 
-## Would a breakthrough in AI settle the question?
+## Would a breakthrough in superintelligence settle the question?
 
 Suppose a new system finds better schedules in every factory that tries it. That would be evidence about those factories. A proof must settle the question for all the relevant inputs, including cases nobody has yet encountered. Equally, a proof that settles the question could leave the factory using yesterday's method.
 
@@ -50,4 +50,4 @@ The factory may be able to schedule every order and still have no reliable evide
 
 A proposal may take too long to describe or check. The right test may be unknown. Future demand, the outcome of an experiment and what counts as fair treatment may resist precise specification. Other computational problems lie outside the scope of this result. Even a fast answer cannot decide whether a community should favour shorter waits, lower costs or more choice.
 
-AI could help mathematicians establish either answer. Progress in proving a related statement is [evidence about what the researchers and their tools can do](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md). It leaves the direction of the answer open.
+Superintelligence could help mathematicians establish either answer. Progress in proving a related statement is [evidence about what the researchers and their tools can do](../evidence-and-open-questions/what-the-evidence-establishes-and-what-remains-uncertain.md). It leaves the direction of the answer open.

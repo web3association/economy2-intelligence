@@ -23,4 +23,4 @@ Cut returns by a quarter to £45,000. Equal shares now pay £450 and leave a £5
 
 Under the second agreement the five owners retain £7,500, or £1,500 each, before any further tax. The £12,500 is the cost of honouring the payment to **all** 100 households. Topping up only the 95 households with no shares would cost £11,875. Under the first agreement owners have no residual dividend this month. Investors may demand different terms for bearing that first loss. Buying shares with borrowed funds would reduce spendable returns further.
 
-This protection still assumes £300 in wages and a profitable industry. What if [the final paid job disappears](an-economy-without-wages.md)? Financial claims and the [power to change a service](https://intelligence.politics2.org/worked-examples-and-future-scenarios/economic-ownership-and-political-authority) can still belong to different people.
+This protection still assumes £300 in wages and a profitable industry. What if [the final paid job disappears](an-economy-without-wages.md)? Financial claims and the power to change a service can still belong to different people.

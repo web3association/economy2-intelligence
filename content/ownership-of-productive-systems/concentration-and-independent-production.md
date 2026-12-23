@@ -12,9 +12,9 @@ A local firm might specialise in one language, reuse an openly available model o
 
 High concentration could reflect temporarily better service. Test that account by watching what happens when a rival matches quality at a lower price. Measure switching time, lost functionality and the share of alternative sales still paying the original supplier.
 
-The [UK cloud investigation](https://www.gov.uk/cma-cases/cloud-services-market-investigation) concerns an existing infrastructure market. Extending its conclusions to every model would be premature. Compare [independent production](../organisations-and-markets/when-can-a-small-producer-compete.md) with [political power to replace a provider](https://intelligence.politics2.org/concentration-of-power/who-can-replace-an-entrenched-provider) separately.
+The [UK cloud investigation](https://www.gov.uk/cma-cases/cloud-services-market-investigation) concerns an existing infrastructure market. Extending its conclusions to every model would be premature. Compare [independent production](../organisations-and-markets/when-can-a-small-producer-compete.md) with political power to replace a provider separately.
 
-A recurring charge on site value can share a location gain while one buyer still controls every connected plot. Several companies with the same owner may have the same effect. A public body can also [close entry at the next contract](https://intelligence.politics2.org/worked-examples-and-future-scenarios/economic-ownership-and-political-authority) by recognising only one supplier's assessments. Track which new producers can actually reach customers.
+A recurring charge on site value can share a location gain while one buyer still controls every connected plot. Several companies with the same owner may have the same effect. A public body can also close entry at the next contract by recognising only one supplier's assessments. Track which new producers can actually reach customers.
 
 ## When does ownership buy a growing share?
 

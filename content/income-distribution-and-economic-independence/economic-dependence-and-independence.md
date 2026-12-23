@@ -21,4 +21,4 @@ A £1,200 reserve buys the shareholder three months to challenge the decision at
 
 The entitlement wins this comparison because it survives the challenge. Change the rules to allow immediate withdrawal or give the shareholder a diversified reserve and the ranking can reverse. Measure actual time without essentials, the cost of leaving and outcomes after successful challenges.
 
-Try the same disagreement under [different ownership arrangements](../economic-arrangements-in-an-automated-economy/comparing-economic-arrangements.md). Economic security can support [political voice](https://intelligence.politics2.org/intelligence-and-political-power/economic-dependence-and-political-voice). Whether people also have independent information and a place to organise remains a separate question.
+Try the same disagreement under [different ownership arrangements](../economic-arrangements-in-an-automated-economy/comparing-economic-arrangements.md). Economic security can support political voice. Whether people also have independent information and a place to organise remains a separate question.

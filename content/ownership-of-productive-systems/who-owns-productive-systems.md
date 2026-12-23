@@ -21,6 +21,6 @@ A cooperative stake carries little practical control if the developer can make t
 
 A builder might retain the right to use yesterday's software, export the designs and commission maintenance elsewhere. These terms can preserve production through a price dispute without buying the developer. They leave the owner free to [reinvest the subscriptions](concentration-and-independent-production.md#when-does-ownership-buy-a-growing-share). Follow both outcomes.
 
-Ownership of the machine also leaves open [who sets the public service's priorities](https://intelligence.politics2.org/control-of-advanced-intelligence/who-controls-which-decisions). Ask who can change a decision when the owner and the user disagree.
+Ownership of the machine also leaves open who sets the public service's priorities. Ask who can change a decision when the owner and the user disagree.
 
 Give every household access to the same model. First let a few suppliers own the equipment, then distribute ownership, then let a public authority run it. Compare the price of leaving, the right to inspect decisions and who receives any surplus. Repeat with the same owners and different income rights. Access can stay constant while economic independence changes.
